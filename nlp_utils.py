@@ -105,6 +105,9 @@ def predict_emotion(text: str) -> str:
     model = _load_model()
     cleaned = _basic_clean(text)
     try:
+        # No word the model has ever seen: do not guess an emotion.
+        if model.named_steps["tfidf"].transform([cleaned]).nnz == 0:
+            return "neutral"
         return str(model.predict([cleaned])[0])
     except Exception:
         return "neutral"
