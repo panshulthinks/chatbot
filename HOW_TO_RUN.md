@@ -1,31 +1,29 @@
-# 🚀 Your Emotion Chatbot is Ready!
+# How to run the emotion chatbot
 
-## ✅ What's Already Done
+## Quick start
 
-Your chatbot is **running and tested**! The server is currently running on **http://localhost:5000**
+### Option 1: Use the live demo
 
-## 🎯 Quick Start
+Open [emotion-chatbot-pearl.vercel.app](https://emotion-chatbot-pearl.vercel.app). The first message can take a few seconds while the server wakes up.
 
-### Option 1: It's Already Running! (Easiest)
-Just open your web browser and go to:
-```
-http://localhost:5000
-```
+### Option 2: Run it on your computer
 
-### Option 2: Start Fresh
-1. Open PowerShell
-2. Navigate to the project:
-   ```powershell
-   cd C:\Users\Panshul\Desktop\newos\emotion-chatbot
+1. Open a terminal in the project folder
+2. Install the packages:
+   ```bash
+   pip install -r requirements.txt
    ```
-3. Run the app:
-   ```powershell
+3. Start the app:
+   ```bash
    python app.py
    ```
 4. Open `http://localhost:5000` in your browser
 
-### Option 3: Use the Batch File
-Double-click `start_chatbot.bat` in the emotion-chatbot folder!
+Press `Ctrl+C` in the terminal to stop it.
+
+### Option 3: Use the batch file (Windows)
+
+Install the packages as above, then double-click `start_chatbot.bat` in the project folder.
 
 ## 🎮 How to Use
 
@@ -64,15 +62,6 @@ Try these messages to see different emotions:
 - `model/emotion_dataset_sample.csv` - Training data
 - `requirements.txt` - Python packages
 
-## 🎓 For Your Resume
-
-This is a **production-ready, end-to-end project** that demonstrates:
-- ✅ Full-stack development (Flask, HTML/CSS/JS)
-- ✅ Machine Learning (scikit-learn, NLP, classification)
-- ✅ Data preprocessing and feature engineering
-- ✅ RESTful API design
-- ✅ Frontend/backend integration
-
 ## 🐛 Troubleshooting
 
 **Server won't start?**
@@ -81,13 +70,8 @@ This is a **production-ready, end-to-end project** that demonstrates:
 
 **Port 5000 already in use?**
 - Stop other applications using port 5000
-- Or change the port in `app.py` (line 41)
+- Or change the port in the last line of `app.py`
 
 **Model not training?**
 - Delete `model/emotion_model.pkl`
 - Restart the app to retrain
-
----
-
-**Enjoy your emotion-aware chatbot! 🎉**
-
